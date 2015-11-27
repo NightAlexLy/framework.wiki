@@ -1,9 +1,9 @@
 ### framework框架暂时存在的问题：
 - framework-common中存在的问题：
-	- AbstractService.java  insert/insert/select/select/selectAll/selectAll方法反编译存在问题
+	- AbstractService.java  insert/insert/select/select/selectAll/selectAll方法编译存在问题
 - framework-http中存在的问题：
 	- RoleManageImpl.java  add方法反编译存在问题
-	- AbstractSessionManager.java  authenticatePassword/checkIn方法反编译存在问题
+	- AbstractSessionManager.java  authenticatePassword/checkIn方法编译存在问题
 
 #### framework-common中的包作用
 	config   提供基本配置的获取以及初始化
